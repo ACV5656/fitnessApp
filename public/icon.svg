@@ -1,0 +1,32 @@
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="15" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="512" height="512" rx="120" fill="#09090b" />
+  
+  <g filter="url(#glow)">
+    <!-- Stylized Dumbbell / Pulse -->
+    <path d="M150 256 L200 206 L260 306 L310 206 L360 256" 
+          stroke="url(#grad)" 
+          stroke-width="40" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"
+          fill="none" />
+          
+    <circle cx="150" cy="256" r="30" fill="url(#grad)" />
+    <circle cx="360" cy="256" r="30" fill="url(#grad)" />
+  </g>
+  
+  <rect x="0" y="0" width="512" height="512" rx="120" stroke="#27272a" stroke-width="10" fill="none" opacity="0.5"/>
+</svg>
